@@ -85,11 +85,25 @@
         <label><input name="lang" type="checkbox" value="B2">B2</label>
         <label><input name="lang" type="checkbox" value="C1">C1</label>
     </fieldset>
-    <fieldset>
-        <legend>Rols preferits</legend>
-        <input type="">
-        </input>
-    </fieldset>
+        <label for="rols">Rols preferits</label>
+        <select id="rols" name="rols[]" multiple size="4">
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option>
+            <option value="devops">DevOps</option>
+            <option value="dades">Dades</option>
+        </select>
+    
+    <label for="urldegithub">URL de GitHub</label>
+    <input type="url" placeholder="https://github.com/usuari">
+    
+    <div>
+        <button type="reset" class="boto-enviar">Esborra-ho tot</button>
+    </div>
+
+    <div>
+    <button type="submit" class="boto-enviar2">Enviar</button>
+    </div>
+
 </form>
 
 <footer>

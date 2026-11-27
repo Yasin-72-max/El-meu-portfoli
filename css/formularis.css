@@ -90,8 +90,8 @@ label {
 }
 
 .boto-enviar {
-    background-color: rgb(0, 0, 0);
-    color: #ffffff;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
     border: 2px solid rgb(0, 0, 0);
     border-radius: 4px;
     box-shadow: #706363;
@@ -101,7 +101,23 @@ label {
     font-weight: bold;
     cursor: pointer;
     margin-top: 5px;
+    width: 250px;
 }
+
+.boto-enviar2 {
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 4px;
+    box-shadow: #706363;
+    padding: 12px 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 5px;
+    width: 250px;
+}
+
 
 footer {
     color: #ffffff;
@@ -124,41 +140,44 @@ footer {
     width: 800px;
     min-height: fit-content;
 }
+
 .grupo-llenguatges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;      
-  align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
 }
 
 .grupo-llenguatges label {
-  display: flex;
-  align-items: center;
-  gap: 6px;        
-  cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
 }
 
 .grupo-llenguatges input[type="checkbox"] {
-  display: inline-block; 
-  width: auto;           
-  margin: 0;
+    display: inline-block;
+    width: auto;
+    margin: 0;
 }
+
 .grupo-nivell {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;      
-  align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
 }
 
 .grupo-nivell label {
-  display: flex;
-  align-items: center;
-  gap: 6px;        
-  cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
 }
 
 .grupo-nivell input[type="checkbox"] {
-  display: inline-block; 
-  width: auto;           
-  margin: 0;
+    display: inline-block;
+    width: auto;
+    margin: 0;
 }
+
