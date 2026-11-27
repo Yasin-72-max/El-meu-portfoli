@@ -172,6 +172,7 @@ footer {
     align-items: center;
     height: 60px;
     min-height: 0;
+    position: relative;
 }
 
 .contingut-principal {

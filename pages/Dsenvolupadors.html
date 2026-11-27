@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolupadors</title>
+    <link rel="stylesheet" href="../css/formularis.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="./sobre_mi.html">Sobre mi</a></li>
+                <li><a href="./estudis.html">Estudis</a></li>
+                <li><a href="./contacta.html">Contacta</a></li>
+                <li><a href="./Dsenvolupadors.html">Desenvolupadors</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+<h1 style="text-align: center;">Recidència de desenvolupadorss</h1>
+<p style="text-align: center;">Omple les teves dades i el teu perfil tècnic</p>
+<form class="form" action="#" method="post">
+    <h2>Dades personals</h2>
+
+    <div>
+        <label for="nom">Nom i cognoms</label>
+        <input type="text" id="nom" name="nom"></input>
+    </div>
+    <div>
+        <label for="email">Correu electrònic</label>
+        <input type="email" id="email" name="correu"></input>
+    </div>
+    <div>
+        <label for="numero">Telèfon</label>
+        <input class="telefon" type="tel" id="telefon" name="telefon" placeholder="9 xifres"></input>
+    </div>
+    <div>
+        <label for="data">Data de naixement</label>
+        <input id="data" class="data" type="datetime-local"></input>
+    </div>
+    <div>
+        <label for="Pais">Pais</label>
+        <select>
+            <option value="Tria un paìs">Tria un paìs</option>
+            <option value="España">España</option>
+            <option value="Portugal">Portugal</option>
+            <option value="Marruecos">Marruecos</option>
+            <option value="Alemania">Alemania</option>
+            <option value="Francia">Francia</option>
+            <option value="Inglaterra">Inglaterra</option>
+        </select>
+    </div>
+    <div>
+        <label for="ciutat">Ciutat</label>
+        <input id="ciutat" name="email"></input>
+    </div>
+</form>
+
+<form class="form" action="#" method="post">
+    <h2>Perfil tècnic</h2>
+
+    <fieldset>
+        <legend>Anys d'experiencia</legend>
+        <input type="range"></input>
+    </fieldset>
+
+    <fieldset class="grupo-llenguatges">
+        <legend>Llenguatges que domines</legend>
+        <label><input name="lang" type="checkbox" value="html">HTML</label>
+        <label><input name="lang" type="checkbox" value="css">CSS</label>
+        <label><input name="lang" type="checkbox" value="javascript">JavaScript</label>
+        <label><input name="lang" type="checkbox" value="php">PHP</label>
+        <label><input name="lang" type="checkbox" value="python">Python</label>
+        <label><input name="lang" type="checkbox" value="java">Java</label>
+    </fieldset>
+
+    <fieldset class="grupo-nivell">
+        <legend>Nivell d'anglès</legend>
+        <label><input name="lang" type="checkbox" value="A2">A2</label>
+        <label><input name="lang" type="checkbox" value="B1">B1</label>
+        <label><input name="lang" type="checkbox" value="B2">B2</label>
+        <label><input name="lang" type="checkbox" value="C1">C1</label>
+    </fieldset>
+    <fieldset>
+        <legend>Rols preferits</legend>
+        <input type="">
+        </input>
+    </fieldset>
+</form>
+
+<footer>
+    <p>&copy; 2026 Yasin Roukdi - Copyright</p>
+</footer>
+
+</body>
